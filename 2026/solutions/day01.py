@@ -1,5 +1,14 @@
 def part1(data):
-  return data
+  data = map(int, data)
+  id_dict = {}
+  for id in data:
+    if id in id_dict:
+      id_dict[id] += 1
+    else:
+      id_dict[id] = 1
+  sorted_ids = sorted(id_dict, key=id_dict.get, reverse=True)
+  result = sorted_ids[0] * sorted_ids[1] * sorted_ids[2]
+  return result
 
 def part2(data):
   pass
