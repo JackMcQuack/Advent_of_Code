@@ -1,7 +1,7 @@
 # Advent_of_Code
 #### Upload and save advent of code solutions.
 ---
-## Progress Tracker
+### Progress Tracker
 2026:
 |Day|Easy|Hard|Link|
 |---|---|---|---|
