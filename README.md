@@ -1,11 +1,13 @@
 # Advent_of_Code
-Upload and save advent of code solutions.
-
+#### Upload and save advent of code solutions.
+---
 ## Progress Tracker
+2026:
 |Day|Easy|Hard|Link|
-|Day 1|[ ] Solved|[ ] Solved|-|
-|Day 2|[ ] Solved|[ ] Solved|-|
-|Day 3|[ ] Solved|[ ] Solved|-|
-|Day 4|[ ] Solved|[ ] Solved|-|
-|Day 5|[ ] Solved|[ ] Solved|-|
-
+|---|---|---|---|
+|01|✰||-|
+|02|||-|
+|03|||-|
+|04|||-|
+|05|||-|
+---
