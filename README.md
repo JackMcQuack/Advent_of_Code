@@ -2,9 +2,10 @@
 Upload and save advent of code solutions.
 
 ## Progress Tracker
-|Day 1|[ ]|[ ]|
-|Day 2|[ ]|[ ]|
-|Day 3|[ ]|[ ]|
-|Day 4|[ ]|[ ]|
-|Day 5|[ ]|[ ]|
+|Day|Easy|Hard|Link|
+|Day 1|[ ] Solved|[ ] Solved|-|
+|Day 2|[ ] Solved|[ ] Solved|-|
+|Day 3|[ ] Solved|[ ] Solved|-|
+|Day 4|[ ] Solved|[ ] Solved|-|
+|Day 5|[ ] Solved|[ ] Solved|-|
 
